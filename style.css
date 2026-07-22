@@ -13,6 +13,7 @@
 }
 
 * { box-sizing: border-box; }
+figure { margin: 0; }
 html { scroll-behavior: smooth; background: var(--bg); }
 body {
   margin: 0;
@@ -247,7 +248,9 @@ button, input, textarea, select { font: inherit; }
 @keyframes flow { from { transform: scaleX(.2); transform-origin: left; } to { transform: scaleX(1); transform-origin: left; } }
 @keyframes signal { to { transform: scaleY(.45); } }
 @media (max-width: 900px) {
-  .project-hero { grid-template-columns: 1fr 1fr; gap: 34px; }
+  .project-hero { grid-template-columns: minmax(0, 1fr); gap: 34px; }
+  .hero-copy, .hero-visual { min-width: 0; }
+  .hero-visual { width: min(100%, 720px); margin-inline: auto; }
   .hero-copy h1 { font-size: clamp(52px, 8vw, 72px); }
   .hero-visual { min-height: 440px; }
   .section-head { gap: 45px; }
