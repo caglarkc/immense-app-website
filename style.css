@@ -247,7 +247,8 @@ button, input, textarea, select { font: inherit; }
 @keyframes line-pulse { 0%,100% { transform: scaleX(.35); } 50% { transform: scaleX(1); } }
 @keyframes flow { from { transform: scaleX(.2); transform-origin: left; } to { transform: scaleX(1); transform-origin: left; } }
 @keyframes signal { to { transform: scaleY(.45); } }
-@media (max-width: 900px) {
+/* The two hero columns need roughly 1,050px including their gap and gutters. */
+@media (max-width: 1050px) {
   .project-hero { grid-template-columns: minmax(0, 1fr); gap: 34px; }
   .hero-copy, .hero-visual { min-width: 0; }
   .hero-visual { width: min(100%, 720px); margin-inline: auto; }
